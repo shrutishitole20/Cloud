@@ -1,0 +1,20 @@
+AWS IAM (Identity and Access Management)
+
+AWS IAM is a service used to manage authentication and authorization in AWS.
+- Authentication: Verifies who the user is.
+- Authorization: Determines what actions the user is allowed to perform.
+Main Components of AWS IAM:
+1. Users: Represents an individual person or application that needs access to AWS resources.
+2. Groups: A collection of IAM users. Permissions can be assigned to a group, and all its users inherit those permissions.
+3. Policies: JSON documents that define what actions are allowed or denied on AWS resources.
+4. Roles: IAM identities that provide temporary permissions to users, applications, or AWS services.
+How IAM works:
+- User → Authentication
+- Policies → Define permissions
+- Groups → Manage multiple users together
+- Roles → Provide temporary access
+Remember:
+
+Authentication = Who are you?
+
+Authorization = What are you allowed to do?
