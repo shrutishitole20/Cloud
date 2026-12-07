@@ -1,0 +1,50 @@
+AWS EC2 (Amazon Elastic Compute Cloud)
+AWS EC2 is a cloud service provided by AWS that offers resizable virtual servers called instances, which we can use to run applications.
+Imagine a real-world example
+Imagine you are running a business and need a server to host your website or application.
+
+Instead of buying and managing physical servers, AWS EC2 allows you to rent virtual servers in the cloud.
+
+These virtual servers are called EC2 Instances.
+Important Components of AWS EC2
+1. Instance Type: Defines the hardware configuration of an instance, such as CPU, RAM, and networking capacity.
+
+2. AMI (Amazon Machine Image): A template that contains the operating system and software configuration required to launch an EC2 instance.
+
+3. Storage: Provides storage for the instance, such as EBS (Elastic Block Store).
+
+4. Security Groups: Act as virtual firewalls that control inbound and outbound traffic for EC2 instances.
+
+5. Key Pair: Used to securely connect to an EC2 instance. It consists of a public key and a private key.
+
+6. Network Settings: Configure how the EC2 instance connects to the network, including VPC, subnet, and IP address.
+
+7. IAM Role: Provides permissions to an EC2 instance so that it can securely access other AWS services.
+
+8. User Data: Allows us to execute scripts automatically when an EC2 instance starts for the first time.
+
+9. Elastic IP: A static public IPv4 address that can be associated with an EC2 instance.
+Security Groups
+Security Groups act as virtual firewalls for EC2 instances.
+
+They control:
+- Inbound traffic: Incoming traffic to the instance.
+- Outbound traffic: Outgoing traffic from the instance.
+Examples of protocols and port numbers:
+Protocol	Port Number	Purpose
+HTTP	80	Used for website communication
+HTTPS	443	Used for secure website communication
+SSH	22	Used for securely accessing a remote server
+
+What is SSH?
+SSH (Secure Shell) is a network protocol that allows us to securely connect to and control a remote machine through a command-line interface.
+
+For example, we can use SSH to connect to a Linux EC2 instance from our local computer.
+
+Remember:
+- EC2 = Virtual server in the cloud.
+- AMI = Template to launch an instance.
+- Instance Type = Hardware configuration.
+- Security Group = Virtual firewall.
+- Key Pair = Secure login credentials.
+- Elastic IP = Static public IP address.
