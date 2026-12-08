@@ -1,4 +1,7 @@
 AWS EC2 (Amazon Elastic Compute Cloud)
+ ec2 - virtual servers
+
+
 AWS EC2 is a cloud service provided by AWS that offers resizable virtual servers called instances, which we can use to run applications.
 Imagine a real-world example
 Imagine you are running a business and need a server to host your website or application.
